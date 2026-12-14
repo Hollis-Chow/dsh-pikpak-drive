@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "PikPak Drive",
+    "description": "Adds a Drive entry to the left sidebar. Browse your connected PikPak cloud drive and right-click a file to attach it to the current conversation as read-only reference, save an editable copy into the workspace, or both. Requires the PikPak MCP connector to be signed in."
+  }
+}

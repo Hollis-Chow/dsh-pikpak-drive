@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "PikPak 雲盤",
+    "description": "在左側欄加入「Drive」入口。瀏覽已連線的 PikPak 雲端磁碟，右鍵檔案即可附加到目前對話（唯讀參考）、存成工作區可編輯副本，或兩者都做。需要先登入 PikPak MCP 連線。"
+  }
+}

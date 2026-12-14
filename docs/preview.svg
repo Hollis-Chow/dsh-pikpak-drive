@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300">
+  <!-- app window -->
+  <rect x="0" y="0" width="640" height="300" rx="16" fill="#eef1f5"/>
+
+  <!-- left sidebar -->
+  <path d="M16 0 H76 V300 H16 A16 16 0 0 1 0 284 V16 A16 16 0 0 1 16 0 Z" fill="#232a33"/>
+  <rect x="22" y="36" width="32" height="32" rx="8" fill="#3a4653"/>
+  <rect x="22" y="84" width="32" height="32" rx="8" fill="#3a4653"/>
+  <rect x="22" y="132" width="32" height="32" rx="8" fill="#3a4653"/>
+  <!-- highlighted Drive entry with down-arrow glyph -->
+  <rect x="22" y="180" width="32" height="32" rx="8" fill="#2f81f7"/>
+  <path d="M38 190 v8 m0 0 -3 -3 m3 3 3 -3" stroke="#ffffff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- panel header -->
+  <rect x="76" y="0" width="564" height="44" fill="#ffffff"/>
+  <line x1="76" y1="44" x2="640" y2="44" stroke="#e3e8ef" stroke-width="1"/>
+  <rect x="96" y="17" width="120" height="10" rx="5" fill="#d7dde5"/>
+  <rect x="570" y="12" width="22" height="20" rx="5" fill="#2f81f7"/>
+  <rect x="598" y="12" width="22" height="20" rx="5" fill="#eef1f5" stroke="#d7dde5" stroke-width="1"/>
+
+  <!-- row 1 -->
+  <rect x="96" y="64" width="92" height="88" rx="10" fill="#ffffff" stroke="#e3e8ef"/>
+  <rect x="130" y="88" width="24" height="16" rx="3" fill="#f2c94c"/>
+  <rect x="130" y="84" width="9" height="6" rx="2" fill="#f2c94c"/>
+  <rect x="114" y="116" width="56" height="5" rx="2.5" fill="#d7dde5"/>
+
+  <!-- selected file tile -->
+  <rect x="200" y="64" width="92" height="88" rx="10" fill="#ffffff" stroke="#2f81f7" stroke-width="2"/>
+  <rect x="238" y="83" width="16" height="22" rx="2" fill="#2f81f7"/>
+  <path d="M254 83 L254 91 L246 83 Z" fill="#ffffff" opacity="0.5"/>
+  <rect x="218" y="116" width="56" height="5" rx="2.5" fill="#d7dde5"/>
+
+  <rect x="304" y="64" width="92" height="88" rx="10" fill="#ffffff" stroke="#e3e8ef"/>
+  <rect x="338" y="88" width="24" height="16" rx="3" fill="#f2c94c"/>
+  <rect x="338" y="84" width="9" height="6" rx="2" fill="#f2c94c"/>
+  <rect x="322" y="116" width="56" height="5" rx="2.5" fill="#d7dde5"/>
+
+  <rect x="408" y="64" width="92" height="88" rx="10" fill="#ffffff" stroke="#e3e8ef"/>
+  <rect x="446" y="83" width="16" height="22" rx="2" fill="#2f81f7"/>
+  <path d="M462 83 L462 91 L454 83 Z" fill="#ffffff" opacity="0.5"/>
+  <rect x="426" y="116" width="56" height="5" rx="2.5" fill="#d7dde5"/>
+
+  <rect x="512" y="64" width="92" height="88" rx="10" fill="#ffffff" stroke="#e3e8ef"/>
+  <rect x="546" y="88" width="24" height="16" rx="3" fill="#f2c94c"/>
+  <rect x="546" y="84" width="9" height="6" rx="2" fill="#f2c94c"/>
+  <rect x="530" y="116" width="56" height="5" rx="2.5" fill="#d7dde5"/>
+
+  <!-- row 2 -->
+  <!-- thumbnail tile -->
+  <rect x="96" y="164" width="92" height="88" rx="10" fill="#ffffff" stroke="#e3e8ef"/>
+  <rect x="122" y="179" width="40" height="30" rx="4" fill="#cfe0f7"/>
+  <circle cx="134" cy="186" r="3" fill="#f2c94c"/>
+  <path d="M122 209 L136 194 L148 202 L154 198 L162 209 Z" fill="#2f81f7"/>
+  <rect x="114" y="216" width="56" height="5" rx="2.5" fill="#d7dde5"/>
+
+  <rect x="200" y="164" width="92" height="88" rx="10" fill="#ffffff" stroke="#e3e8ef"/>
+  <rect x="234" y="188" width="24" height="16" rx="3" fill="#f2c94c"/>
+  <rect x="234" y="184" width="9" height="6" rx="2" fill="#f2c94c"/>
+  <rect x="218" y="216" width="56" height="5" rx="2.5" fill="#d7dde5"/>
+
+  <rect x="304" y="164" width="92" height="88" rx="10" fill="#ffffff" stroke="#e3e8ef"/>
+  <rect x="342" y="183" width="16" height="22" rx="2" fill="#2f81f7"/>
+  <path d="M358 183 L358 191 L350 183 Z" fill="#ffffff" opacity="0.5"/>
+  <rect x="322" y="216" width="56" height="5" rx="2.5" fill="#d7dde5"/>
+
+  <!-- thumbnail tile -->
+  <rect x="408" y="164" width="92" height="88" rx="10" fill="#ffffff" stroke="#e3e8ef"/>
+  <rect x="434" y="179" width="40" height="30" rx="4" fill="#cfe0f7"/>
+  <circle cx="446" cy="186" r="3" fill="#f2c94c"/>
+  <path d="M434 209 L448 194 L460 202 L466 198 L474 209 Z" fill="#2f81f7"/>
+  <rect x="426" y="216" width="56" height="5" rx="2.5" fill="#d7dde5"/>
+
+  <rect x="512" y="164" width="92" height="88" rx="10" fill="#ffffff" stroke="#e3e8ef"/>
+  <rect x="550" y="183" width="16" height="22" rx="2" fill="#2f81f7"/>
+  <path d="M566 183 L566 191 L558 183 Z" fill="#ffffff" opacity="0.5"/>
+  <rect x="530" y="216" width="56" height="5" rx="2.5" fill="#d7dde5"/>
+
+  <!-- context menu floating over the selected tile -->
+  <rect x="312" y="60" width="146" height="80" rx="10" fill="#ffffff" stroke="#d7dde3"/>
+  <rect x="322" y="70" width="126" height="12" rx="4" fill="#e8f0fd"/>
+  <circle cx="330" cy="76" r="3" fill="#2f81f7"/>
+  <rect x="322" y="90" width="126" height="12" rx="4" fill="#f2f5f9"/>
+  <rect x="322" y="110" width="126" height="12" rx="4" fill="#f2f5f9"/>
+</svg>

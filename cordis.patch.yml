@@ -1,0 +1,18 @@
+# dsh-pikpak-drive — one bundle, two rows:
+#   1. pikpak-drive       the host plugin (serves /api/pikpak-drive) + browser panel
+#   2. mcp-server-pikpak  the PikPak MCP connector (streamable HTTP + OAuth)
+#
+# The connector row resolves from the DSH installation
+# (@deepseek-ai/dsh-mcp-manager), so no dependency is declared for it.
+- insert:
+    - id: pikpak-drive
+      name: 'dsh-pikpak-drive'
+    - id: mcp-server-pikpak
+      name: '@deepseek-ai/dsh-mcp-manager/server'
+      config:
+        serverName: pikpak
+        transport: streamable-http
+        url: https://pikpak.ai/mcp
+        headers: {}
+        oauth:
+          credentialKey: mcp-client/pikpak
